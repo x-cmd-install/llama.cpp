@@ -14,24 +14,24 @@ x install llama.cpp
 
 ## 代码洞察
 
-合计: **1,101,635** 行代码（覆盖前 5 种语言、共 **2281** 个文件）。
+合计: **1,102,556** 行代码（覆盖前 5 种语言、共 **2282** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Cpp | 480,992 | 35,642 | 82,500 | 806 |
-| CHeader | 155,843 | 27,592 | 29,976 | 362 |
-| C | 86,684 | 4,357 | 16,277 | 106 |
-| Python | 79,553 | 5,133 | 14,858 | 272 |
+| Cpp | 481,385 | 35,691 | 82,574 | 807 |
+| CHeader | 155,884 | 27,597 | 29,987 | 362 |
+| C | 86,725 | 4,361 | 16,283 | 106 |
+| Python | 79,645 | 5,135 | 14,869 | 272 |
 | TypeScript | 66,308 | 14,438 | 15,470 | 735 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.5 / 10**
+总评分: **4.6 / 10**
 
 评分最低的几项:
 
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -42,50 +42,34 @@ x install llama.cpp
 
 ## 发布
 
-- **最新版本**: `b12843` (2026-11-26)
-- **最近提交**: 2026-11-28
+- **最新版本**: `b12858` (2026-11-26)
+- **最近提交**: 2026-11-30
 - **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 136,548 · **Fork**: 26,235 · **开放 issue**: 11,085 · **贡献者**: 2,294
+- **Star**: 136,701 · **Fork**: 26,289 · **开放 issue**: 11,109 · **贡献者**: 2,298
 
 ## 累计统计
 
-- **发布数**: 8414 · **已合并 PR**: 12075 · **开放 PR**: 1990 · **已关闭 issue**: 10383 · **开放 issue**: 702 · **提交数**: 12843
+- **发布数**: 8426 · **已合并 PR**: 12092 · **开放 PR**: 2012 · **已关闭 issue**: 10390 · **开放 issue**: 719 · **提交数**: 12860
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [nightly-tag.txt](https://github.com/ggerganov/llama.cpp/releases/download/v1.1.0/nightly-tag.txt) | 7 B | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/llama.cpp) 上共有 **168** 个发行版报告此项目。**54** 个 ✅ 已是最新上游版本，**89** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.0.0` | 🪦 legacy |
-| Debian 14 | `0.9.0` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `b8681` | ⚠️ outdated |
-| Arch | `1.0.0` | ⚠️ outdated |
-| Homebrew | `1.1.0` | ✅ latest |
-| Fedora rawhide | `b11232` | ⚠️ outdated |
-| Nix unstable | `1.1.0` | ✅ latest |
-| Alpine edge | `1.1.0` | ✅ latest |
-| openSUSE Tumbleweed | `1.0.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -96,4 +80,4 @@ llama.cpp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:48:04Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:09:49Z._
