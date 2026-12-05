@@ -14,15 +14,15 @@ x install llama.cpp
 
 ## Code insight
 
-Total: **1,119,725** lines of code across **2322** files in the top 5 languages.
+Total: **1,126,648** lines of code across **2403** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 491,135 | 36,072 | 83,316 | 817 |
-| CHeader | 158,192 | 27,745 | 30,293 | 373 |
-| C | 89,075 | 4,320 | 16,486 | 110 |
-| Python | 80,135 | 5,158 | 14,965 | 274 |
-| TypeScript | 67,037 | 14,659 | 15,663 | 748 |
+| Cpp | 491,413 | 35,784 | 83,482 | 890 |
+| CHeader | 161,806 | 27,995 | 30,740 | 375 |
+| C | 90,655 | 4,349 | 16,684 | 110 |
+| Python | 80,171 | 5,162 | 14,971 | 274 |
+| TypeScript | 67,919 | 14,844 | 15,861 | 754 |
 
 ## OpenSSF Scorecard
 
@@ -42,34 +42,34 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `b12973`
-- **Last commit**: 2026-12-03
+- **Latest**: `b13004` (2026-12-04)
+- **Last commit**: 2026-12-05
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 137,175 · **Forks**: 26,477 · **Open issues**: 11,190 · **Contributors**: 2,330
+- **Stars**: 137,355 · **Forks**: 26,556 · **Open issues**: 11,231 · **Contributors**: 2,333
 
 ## Totals (cumulative)
 
-- **Releases**: 8485 · **Merged PRs**: 12205 · **Open PRs**: 2047 · **Closed issues**: 10469 · **Open issues**: 721 · **Commits**: 12973
+- **Releases**: 8501 · **Merged PRs**: 12236 · **Open PRs**: 2086 · **Closed issues**: 10485 · **Open issues**: 746 · **Commits**: 13005
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 100 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 100 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-05 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 100 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 100 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 100 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [nightly-tag.txt](https://github.com/ggerganov/llama.cpp/releases/download/v1.1.0/nightly-tag.txt) | 7 B | `other` |
+| [nightly-tag.txt](https://github.com/ggerganov/llama.cpp/releases/download/v1.1.1/nightly-tag.txt) | 7 B | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for llama.cpp lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:19:09Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:30:47Z._
