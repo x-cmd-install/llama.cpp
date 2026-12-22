@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7,
       "digest": "sha256:751931f6bc040682f10b60f0878e94fb5b0d5d2f410098e70b830c18191aa755",
-      "download_count": 41999,
+      "download_count": 52888,
       "created_at": "2026-12-16T10:52:56Z",
       "updated_at": "2026-12-16T10:52:56Z",
       "browser_download_url": "https://github.com/ggml-org/llama.cpp/releases/download/v1.2.0/nightly-tag.txt"
