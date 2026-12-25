@@ -1,25 +1,3 @@
-- repo: gnuguix
-  srcname: llama-cpp
-  binname: llama-cpp
-  visiblename: llama-cpp
-  version: 1.1.1
-  origversion: null
-  status: newest
-  summary: Port of Facebook's LLaMA model in C/C++
-- repo: nix_stable_24_11
-  srcname: llama-cpp
-  visiblename: llama-cpp
-  version: b4154
-  origversion: "4154"
-  status: outdated
-  summary: Inference of Meta's LLaMA model (and others) in pure C/C++
-  maintainers:
-    - 7rat13@gmail.com
-    - elo-nixos@nerdworks.de
-    - philip.taron@gmail.com
-    - b980120@hotmail.com
-  licenses:
-    - MIT
 - repo: aixtoolbox
   srcname: llama-cpp
   binnames:
@@ -692,8 +670,8 @@
   srcname: llama.cpp
   binname: llama
   visiblename: llama
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama tool from llama.cpp
   maintainers:
@@ -705,8 +683,8 @@
   srcname: llama.cpp
   binname: llama-batched
   visiblename: llama-batched
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-batched tool from llama.cpp
   maintainers:
@@ -718,8 +696,8 @@
   srcname: llama.cpp
   binname: llama-batched-bench
   visiblename: llama-batched-bench
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-batched-bench tool from llama.cpp
   maintainers:
@@ -731,8 +709,8 @@
   srcname: llama.cpp
   binname: llama-bench
   visiblename: llama-bench
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-bench tool from llama.cpp
   maintainers:
@@ -744,26 +722,12 @@
   srcname: llama.cpp
   binname: llama-cli
   visiblename: llama-cli
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-cli tool from llama.cpp
   maintainers:
     - hugo@whynothugo.nl
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: llama-cpp
-  visiblename: llama-cpp
-  version: b5311
-  origversion: "5311"
-  status: outdated
-  summary: Inference of Meta's LLaMA model (and others) in pure C/C++
-  maintainers:
-    - 7rat13@gmail.com
-    - elo-nixos@nerdworks.de
-    - philip.taron@gmail.com
-    - b980120@hotmail.com
   licenses:
     - MIT
 - repo: alpine_edge
@@ -771,8 +735,8 @@
   srcname: llama.cpp
   binname: llama-completion
   visiblename: llama-completion
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-completion tool from llama.cpp
   maintainers:
@@ -784,8 +748,8 @@
   srcname: llama.cpp
   binname: llama-debug
   visiblename: llama-debug
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-debug tool from llama.cpp
   maintainers:
@@ -797,8 +761,8 @@
   srcname: llama.cpp
   binname: llama-diffusion-cli
   visiblename: llama-diffusion-cli
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-diffusion-cli tool from llama.cpp
   maintainers:
@@ -810,12 +774,24 @@
   srcname: llama.cpp
   binname: llama-embedding
   visiblename: llama-embedding
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-embedding tool from llama.cpp
   maintainers:
     - hugo@whynothugo.nl
+  licenses:
+    - MIT
+- repo: aur
+  srcname: llama.cpp-git
+  binname: llama.cpp-git
+  visiblename: llama.cpp-git
+  version: b9554.r2.19bba67c1f
+  origversion: b9554.r2.19bba67c1f-2
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++
+  maintainers:
+    - lapsus@aur
   licenses:
     - MIT
 - repo: alpine_edge
@@ -823,8 +799,8 @@
   srcname: llama.cpp
   binname: llama-eval-callback
   visiblename: llama-eval-callback
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-eval-callback tool from llama.cpp
   maintainers:
@@ -836,8 +812,8 @@
   srcname: llama.cpp
   binname: llama-finetune
   visiblename: llama-finetune
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-finetune tool from llama.cpp
   maintainers:
@@ -849,8 +825,8 @@
   srcname: llama.cpp
   binname: llama-fit-params
   visiblename: llama-fit-params
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-fit-params tool from llama.cpp
   maintainers:
@@ -862,8 +838,8 @@
   srcname: llama.cpp
   binname: llama-gen-docs
   visiblename: llama-gen-docs
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-gen-docs tool from llama.cpp
   maintainers:
@@ -875,8 +851,8 @@
   srcname: llama.cpp
   binname: llama-gguf
   visiblename: llama-gguf
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-gguf tool from llama.cpp
   maintainers:
@@ -888,8 +864,8 @@
   srcname: llama.cpp
   binname: llama-gguf-hash
   visiblename: llama-gguf-hash
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-gguf-hash tool from llama.cpp
   maintainers:
@@ -901,8 +877,8 @@
   srcname: llama.cpp
   binname: llama-gguf-split
   visiblename: llama-gguf-split
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-gguf-split tool from llama.cpp
   maintainers:
@@ -914,8 +890,8 @@
   srcname: llama.cpp
   binname: llama-idle
   visiblename: llama-idle
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-idle tool from llama.cpp
   maintainers:
@@ -927,8 +903,8 @@
   srcname: llama.cpp
   binname: llama-imatrix
   visiblename: llama-imatrix
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-imatrix tool from llama.cpp
   maintainers:
@@ -940,8 +916,8 @@
   srcname: llama.cpp
   binname: llama-lookahead
   visiblename: llama-lookahead
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-lookahead tool from llama.cpp
   maintainers:
@@ -953,8 +929,8 @@
   srcname: llama.cpp
   binname: llama-lookup
   visiblename: llama-lookup
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-lookup tool from llama.cpp
   maintainers:
@@ -966,8 +942,8 @@
   srcname: llama.cpp
   binname: llama-lookup-create
   visiblename: llama-lookup-create
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-lookup-create tool from llama.cpp
   maintainers:
@@ -979,8 +955,8 @@
   srcname: llama.cpp
   binname: llama-lookup-merge
   visiblename: llama-lookup-merge
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-lookup-merge tool from llama.cpp
   maintainers:
@@ -992,8 +968,8 @@
   srcname: llama.cpp
   binname: llama-lookup-stats
   visiblename: llama-lookup-stats
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-lookup-stats tool from llama.cpp
   maintainers:
@@ -1005,8 +981,8 @@
   srcname: llama.cpp
   binname: llama-mtmd-cli
   visiblename: llama-mtmd-cli
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-mtmd-cli tool from llama.cpp
   maintainers:
@@ -1018,8 +994,8 @@
   srcname: llama.cpp
   binname: llama-parallel
   visiblename: llama-parallel
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-parallel tool from llama.cpp
   maintainers:
@@ -1031,8 +1007,8 @@
   srcname: llama.cpp
   binname: llama-passkey
   visiblename: llama-passkey
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-passkey tool from llama.cpp
   maintainers:
@@ -1044,8 +1020,8 @@
   srcname: llama.cpp
   binname: llama-perplexity
   visiblename: llama-perplexity
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-perplexity tool from llama.cpp
   maintainers:
@@ -1057,8 +1033,8 @@
   srcname: llama.cpp
   binname: llama-quantize
   visiblename: llama-quantize
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-quantize tool from llama.cpp
   maintainers:
@@ -1070,8 +1046,8 @@
   srcname: llama.cpp
   binname: llama-results
   visiblename: llama-results
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-results tool from llama.cpp
   maintainers:
@@ -1083,8 +1059,8 @@
   srcname: llama.cpp
   binname: llama-retrieval
   visiblename: llama-retrieval
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-retrieval tool from llama.cpp
   maintainers:
@@ -1096,8 +1072,8 @@
   srcname: llama.cpp
   binname: llama-server
   visiblename: llama-server
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-server tool from llama.cpp
   maintainers:
@@ -1109,8 +1085,8 @@
   srcname: llama.cpp
   binname: llama-server-openrc
   visiblename: llama-server-openrc
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama.cpp server (OpenRC init scripts)
   maintainers:
@@ -1122,8 +1098,8 @@
   srcname: llama.cpp
   binname: llama-simple
   visiblename: llama-simple
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-simple tool from llama.cpp
   maintainers:
@@ -1135,8 +1111,8 @@
   srcname: llama.cpp
   binname: llama-simple-chat
   visiblename: llama-simple-chat
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-simple-chat tool from llama.cpp
   maintainers:
@@ -1148,8 +1124,8 @@
   srcname: llama.cpp
   binname: llama-speculative
   visiblename: llama-speculative
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-speculative tool from llama.cpp
   maintainers:
@@ -1161,8 +1137,8 @@
   srcname: llama.cpp
   binname: llama-speculative-simple
   visiblename: llama-speculative-simple
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-speculative-simple tool from llama.cpp
   maintainers:
@@ -1174,8 +1150,8 @@
   srcname: llama.cpp
   binname: llama-tokenize
   visiblename: llama-tokenize
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-tokenize tool from llama.cpp
   maintainers:
@@ -1187,8 +1163,8 @@
   srcname: llama.cpp
   binname: llama-tts
   visiblename: llama-tts
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: llama-tts tool from llama.cpp
   maintainers:
@@ -1200,8 +1176,8 @@
   srcname: llama.cpp
   binname: llama.cpp
   visiblename: llama.cpp
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: LLM inference in C/C++ (with Vulkan GPU acceleration)
   maintainers:
@@ -1213,8 +1189,8 @@
   srcname: llama.cpp
   binname: llama.cpp-dev
   visiblename: llama.cpp-dev
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: LLM inference in C/C++ (with Vulkan GPU acceleration) (development files)
   maintainers:
@@ -1226,20 +1202,32 @@
   srcname: llama.cpp
   binname: llama.cpp-libs
   visiblename: llama.cpp-libs
-  version: 1.1.1
-  origversion: 1.1.1-r0
+  version: 1.2.0
+  origversion: 1.2.0-r0
   status: newest
   summary: LLM inference in C/C++ (with Vulkan GPU acceleration) (shared libraries)
   maintainers:
     - hugo@whynothugo.nl
   licenses:
     - MIT
+- repo: aur
+  srcname: llama.cpp-hip-git
+  binname: llama.cpp-hip-git
+  visiblename: llama.cpp-hip-git
+  version: b9881.r1.g4871961
+  origversion: b9881.r1.g4871961-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with AMD ROCm optimizations, git version)
+  maintainers:
+    - orion-zhen@aur
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: llama.cpp
   binnames:
-    - libllama
-    - libllama-debuginfo
     - libllama-devel
+    - libllama1
+    - libllama1-debuginfo
     - llama.cpp
     - llama.cpp-cpu
     - llama.cpp-cpu-debuginfo
@@ -1248,8 +1236,8 @@
     - llama.cpp-vulkan
     - llama.cpp-vulkan-debuginfo
   visiblename: llama.cpp
-  version: 0.8.0
-  origversion: 2:0.8.0-alt1
+  version: 1.1.1
+  origversion: 2:1.1.1-alt1
   status: outdated
   summary: LLM inference in C/C++
   maintainers:
@@ -1274,7 +1262,7 @@
   visiblename: llama.cpp
   version: 1.1.1
   origversion: 2:1.1.1-alt1
-  status: newest
+  status: outdated
   summary: LLM inference in C/C++
   maintainers:
     - rider@altlinux.org
@@ -1286,9 +1274,9 @@
   srcname: runtime-creativity/llama.cpp
   binname: llama.cpp
   visiblename: llama.cpp
-  version: b10453
-  origversion: "10453"
-  status: outdated
+  version: 1.2.0
+  origversion: null
+  status: newest
   summary: C++ implementation of LLM inference
   maintainers:
     - fallback-mnt-aosc@repology
@@ -1299,8 +1287,8 @@
   srcname: llama-cpp
   binname: llama-cpp
   visiblename: llama-cpp
-  version: 1.1.1
-  origversion: 1.1.1-1
+  version: 1.2.0
+  origversion: 1.2.0-1
   status: newest
   summary: LLM inference in C/C++
   licenses:
@@ -1404,35 +1392,11 @@
   licenses:
     - MIT
 - repo: aur
-  srcname: llama.cpp-git
-  binname: llama.cpp-git
-  visiblename: llama.cpp-git
-  version: b9554.r2.19bba67c1f
-  origversion: b9554.r2.19bba67c1f-1
-  status: rolling
-  summary: Port of Facebook's LLaMA model in C/C++
-  maintainers:
-    - lapsus@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: llama.cpp-hip-git
-  binname: llama.cpp-hip-git
-  visiblename: llama.cpp-hip-git
-  version: b9881.r1.g4871961
-  origversion: b9881.r1.g4871961-1
-  status: rolling
-  summary: Port of Facebook's LLaMA model in C/C++ (with AMD ROCm optimizations, git version)
-  maintainers:
-    - orion-zhen@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: llama.cpp-sycl
   binname: llama.cpp-sycl
   visiblename: llama.cpp-sycl
-  version: v1.1.1
-  origversion: v1.1.1-1
+  version: v1.2.0
+  origversion: v1.2.0-1
   status: outdated
   summary: llama.cpp with Intel Arc GPU acceleration via SYCL/oneAPI. Please read the README on Codeberg before use.
   maintainers:
@@ -1481,21 +1445,6 @@
   version: 0.6.0
   origversion: null
   status: outdated
-- repo: fedora_42
-  subrepo: release
-  srcname: llama-cpp
-  binnames:
-    - llama-cpp
-    - llama-cpp-devel
-  visiblename: llama-cpp
-  version: b4094
-  origversion: b4094-10.fc42
-  status: outdated
-  summary: Port of Facebook's LLaMA model in C/C++
-  licenses:
-    - MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
-  categories:
-    - Unspecified
 - repo: debian_14
   subrepo: forky/main
   srcname: llama.cpp
@@ -1535,8 +1484,8 @@
     - llama.cpp-tests
     - python3-gguf
   visiblename: llama.cpp
-  version: 1.1.0
-  origversion: 1:1.1.0+dfsg-2
+  version: 1.1.1
+  origversion: 1:1.1.1+dfsg-1
   status: legacy
   maintainers:
     - debian-ai@lists.debian.org
@@ -1559,8 +1508,8 @@
     - llama.cpp-tests
     - python3-gguf
   visiblename: llama.cpp
-  version: 1.1.1
-  origversion: 1:1.1.1+dfsg-1
+  version: 1.2.0
+  origversion: 1:1.2.0+dfsg-1
   status: newest
   maintainers:
     - debian-ai@lists.debian.org
@@ -1602,8 +1551,8 @@
     - llama.cpp-tests
     - python3-gguf
   visiblename: llama.cpp
-  version: 1.1.1
-  origversion: 1:1.1.1+dfsg-1
+  version: 1.2.0
+  origversion: 1:1.2.0+dfsg-1
   status: newest
   maintainers:
     - debian-ai@lists.debian.org
@@ -1615,7 +1564,7 @@
   subrepo: tombriden
   srcname: machine-learning/llama-cpp
   visiblename: machine-learning/llama-cpp
-  version: 1.1.1
+  version: 1.2.0
   origversion: null
   status: newest
   summary: LLM inference in C/C++
@@ -1677,6 +1626,21 @@
   version: b2879
   origversion: b2879-7.fc41
   status: legacy
+  summary: Port of Facebook's LLaMA model in C/C++
+  licenses:
+    - MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: llama-cpp
+  binnames:
+    - llama-cpp
+    - llama-cpp-devel
+  visiblename: llama-cpp
+  version: b4094
+  origversion: b4094-10.fc42
+  status: outdated
   summary: Port of Facebook's LLaMA model in C/C++
   licenses:
     - MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
@@ -1749,8 +1713,8 @@
     - llama-cpp
     - llama-cpp-devel
   visiblename: llama-cpp
-  version: b12651
-  origversion: b12651-2.fc46
+  version: b13417
+  origversion: b13417-1.fc46
   status: outdated
   summary: Port of Facebook's LLaMA model in C/C++
   licenses:
@@ -1761,8 +1725,8 @@
   srcname: misc/llama-cpp
   binname: llama-cpp
   visiblename: misc/llama-cpp
-  version: b12181
-  origversion: "12181"
+  version: b13368
+  origversion: "13368"
   status: outdated
   summary: Facebook's LLaMA model in C/C++
   maintainers:
@@ -1774,22 +1738,7 @@
   visiblename: sci-ml/llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
-  summary: Port of Facebook's LLaMA model in C/C++
-  maintainers:
-    - negril.nx+gentoo@gmail.com
-    - stefan@sydow.email
-    - gilles.dartiguelongue@esiee.org
-  licenses:
-    - MIT
-  categories:
-    - sci-ml
-- repo: gentoo_ovl_guru
-  srcname: sci-ml/llama-cpp
-  visiblename: sci-ml/llama-cpp
-  version: 1.1.0
-  origversion: null
-  status: legacy
+  status: outdated
   summary: Port of Facebook's LLaMA model in C/C++
   maintainers:
     - negril.nx+gentoo@gmail.com
@@ -1811,24 +1760,17 @@
     - stefan@sydow.email
     - gilles.dartiguelongue@esiee.org
   licenses:
-    - MIT
+    - MIT vulkan? ( Apache-2.0 BSD )
   categories:
     - sci-ml
-- repo: gentoo_ovl_guru
-  srcname: sci-ml/llama-cpp
-  visiblename: sci-ml/llama-cpp
-  version: 1.0.0
+- repo: gnuguix
+  srcname: llama-cpp
+  binname: llama-cpp
+  visiblename: llama-cpp
+  version: 1.1.1
   origversion: null
-  status: legacy
+  status: outdated
   summary: Port of Facebook's LLaMA model in C/C++
-  maintainers:
-    - negril.nx+gentoo@gmail.com
-    - stefan@sydow.email
-    - gilles.dartiguelongue@esiee.org
-  licenses:
-    - MIT
-  categories:
-    - sci-ml
 - repo: haikuports_master
   srcname: dev-cpp/llama-cpp
   visiblename: dev-cpp/llama-cpp
@@ -1840,7 +1782,7 @@
 - repo: homebrew
   srcname: llama.cpp
   visiblename: llama.cpp
-  version: 1.1.1
+  version: 1.2.0
   origversion: null
   status: newest
   summary: LLM inference in C/C++
@@ -1979,26 +1921,12 @@
     - MIT
   categories:
     - sci-misc
-- repo: nix_stable_25_11
-  srcname: llama-cpp
-  visiblename: llama-cpp
-  version: b6981
-  origversion: "6981"
-  status: outdated
-  summary: Inference of Meta's LLaMA model (and others) in pure C/C++
-  maintainers:
-    - ihar.hrachyshka@gmail.com
-    - 7rat13@gmail.com
-    - philip.taron@gmail.com
-    - b980120@hotmail.com
-  licenses:
-    - MIT
 - repo: liguros_develop
   srcname: sci-ml/llama-cpp
   visiblename: sci-ml/llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Port of Facebook's LLaMA model in C/C++
   maintainers:
     - negril.nx+gentoo@gmail.com
@@ -2020,44 +1948,14 @@
     - stefan@sydow.email
     - gilles.dartiguelongue@esiee.org
   licenses:
-    - MIT
-  categories:
-    - sci-ml
-- repo: liguros_develop
-  srcname: sci-ml/llama-cpp
-  visiblename: sci-ml/llama-cpp
-  version: 1.0.0
-  origversion: null
-  status: legacy
-  summary: Port of Facebook's LLaMA model in C/C++
-  maintainers:
-    - negril.nx+gentoo@gmail.com
-    - stefan@sydow.email
-    - gilles.dartiguelongue@esiee.org
-  licenses:
-    - MIT
-  categories:
-    - sci-ml
-- repo: liguros_develop
-  srcname: sci-ml/llama-cpp
-  visiblename: sci-ml/llama-cpp
-  version: 1.1.0
-  origversion: null
-  status: legacy
-  summary: Port of Facebook's LLaMA model in C/C++
-  maintainers:
-    - negril.nx+gentoo@gmail.com
-    - stefan@sydow.email
-    - gilles.dartiguelongue@esiee.org
-  licenses:
-    - MIT
+    - MIT vulkan? ( Apache-2.0 BSD )
   categories:
     - sci-ml
 - repo: macports
   srcname: llm/llama.cpp
   binname: llama.cpp
   visiblename: llama.cpp
-  version: 1.1.1
+  version: 1.2.0
   origversion: null
   status: newest
   summary: LLM inference in C/C++
@@ -2073,8 +1971,8 @@
   srcname: llama-cpp
   binname: llama-cpp
   visiblename: llama-cpp
-  version: 0.9.0
-  origversion: 0.9.0-1
+  version: 1.1.1
+  origversion: 1.1.1-1
   status: outdated
   summary: LLM inference in C/C++
   licenses:
@@ -2084,9 +1982,9 @@
   srcname: llama-cpp
   binname: llama-cpp
   visiblename: llama-cpp
-  version: 1.0.0
-  origversion: 1.0.0-1
-  status: outdated
+  version: 1.2.0
+  origversion: 1.2.0-1
+  status: newest
   summary: LLM inference in C/C++
   licenses:
     - MIT
@@ -2095,8 +1993,8 @@
   srcname: llama-cpp
   binname: llama-cpp
   visiblename: llama-cpp
-  version: 1.1.1
-  origversion: 1.1.1-1
+  version: 1.2.0
+  origversion: 1.2.0-1
   status: newest
   summary: LLM inference in C/C++
   licenses:
@@ -2105,18 +2003,32 @@
   srcname: mingw-w64-llama.cpp
   binname: mingw-w64-clang-x86_64-llama.cpp
   visiblename: mingw-w64-clang-x86_64-llama.cpp
-  version: 1.1.1
-  origversion: 1~1.1.1-1
+  version: 1.2.0
+  origversion: 1~1.2.0-1
   status: newest
   summary: LLM inference in C/C++ (mingw-w64)
   licenses:
     - spdx:MIT
+- repo: slitaz_x86_64
+  srcname: llama.cpp
+  binname: llama.cpp
+  visiblename: llama.cpp
+  version: b13368
+  origversion: null
+  status: outdated
+  summary: Lightweight LLM inference engine in C/C++ (runtime)
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - misc
 - repo: msys2_clangarm64
   srcname: mingw-w64-llama.cpp
   binname: mingw-w64-clang-aarch64-llama.cpp
   visiblename: mingw-w64-clang-aarch64-llama.cpp
-  version: 1.1.1
-  origversion: 1~1.1.1-1
+  version: 1.2.0
+  origversion: 1~1.2.0-1
   status: newest
   summary: LLM inference in C/C++ (mingw-w64)
   licenses:
@@ -2125,8 +2037,8 @@
   srcname: mingw-w64-llama.cpp
   binname: mingw-w64-ucrt-x86_64-llama.cpp
   visiblename: mingw-w64-ucrt-x86_64-llama.cpp
-  version: 1.1.1
-  origversion: 1~1.1.1-1
+  version: 1.2.0
+  origversion: 1~1.2.0-1
   status: newest
   summary: LLM inference in C/C++ (mingw-w64)
   licenses:
@@ -2142,6 +2054,48 @@
     - 7rat13@gmail.com
     - elo-nixos@nerdworks.de
     - philip.taron@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: llama-cpp
+  visiblename: llama-cpp
+  version: b4154
+  origversion: "4154"
+  status: outdated
+  summary: Inference of Meta's LLaMA model (and others) in pure C/C++
+  maintainers:
+    - 7rat13@gmail.com
+    - elo-nixos@nerdworks.de
+    - philip.taron@gmail.com
+    - b980120@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: llama-cpp
+  visiblename: llama-cpp
+  version: b5311
+  origversion: "5311"
+  status: outdated
+  summary: Inference of Meta's LLaMA model (and others) in pure C/C++
+  maintainers:
+    - 7rat13@gmail.com
+    - elo-nixos@nerdworks.de
+    - philip.taron@gmail.com
+    - b980120@hotmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: llama-cpp
+  visiblename: llama-cpp
+  version: b6981
+  origversion: "6981"
+  status: outdated
+  summary: Inference of Meta's LLaMA model (and others) in pure C/C++
+  maintainers:
+    - ihar.hrachyshka@gmail.com
+    - 7rat13@gmail.com
+    - philip.taron@gmail.com
+    - b980120@hotmail.com
   licenses:
     - MIT
 - repo: nix_stable_25_11
@@ -2300,17 +2254,6 @@
     - skainsworth@gmail.com
     - prayag.bhakar@gmail.com
     - ethan@ethancedwards.com
-- repo: stalix_dev
-  srcname: bin/llama/cpp/vulkan
-  binname: bin/llama/cpp/vulkan
-  visiblename: bin/llama/cpp/vulkan
-  version: b7086
-  origversion: null
-  status: outdated
-  maintainers:
-    - anton@samokhvalov.xyz
-  categories:
-    - bin
 - repo: nix_stable_26_11
   srcname: llama-cpp-vulkan
   visiblename: llama-cpp
@@ -2338,7 +2281,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Inference of Meta's LLaMA model (and others) in pure C/C++
   maintainers:
     - ihar.hrachyshka@gmail.com
@@ -2360,7 +2303,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Inference of Meta's LLaMA model (and others) in pure C/C++, with CUDA support
   maintainers:
     - ihar.hrachyshka@gmail.com
@@ -2382,7 +2325,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Inference of Meta's LLaMA model (and others) in pure C/C++, with ROCm support
   maintainers:
     - ihar.hrachyshka@gmail.com
@@ -2404,7 +2347,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Inference of Meta's LLaMA model (and others) in pure C/C++, with SYCL support
   maintainers:
     - ihar.hrachyshka@gmail.com
@@ -2424,7 +2367,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: Inference of Meta's LLaMA model (and others) in pure C/C++, with Vulkan support
   maintainers:
     - ihar.hrachyshka@gmail.com
@@ -2456,9 +2399,9 @@
   srcname: misc/llama.cpp
   binname: llama.cpp
   visiblename: misc/llama.cpp
-  version: 1.1.0
+  version: 1.2.0
   origversion: null
-  status: outdated
+  status: newest
   summary: LLM inference system
   maintainers:
     - kirill@korins.ky
@@ -2545,6 +2488,24 @@
     - kylin@unknown
   categories:
     - libs
+- repo: openmamba
+  subrepo: base
+  srcname: llama-cpp
+  binnames:
+    - llama-cpp
+    - libllama-cpp
+    - libllama-cpp-devel
+  visiblename: llama-cpp
+  version: 1.2.0
+  origversion: 1.2.0-1mamba
+  status: newest
+  summary: LLM inference in C/C++
+  maintainers:
+    - claude@openmamba.org
+  licenses:
+    - MIT
+  categories:
+    - Applications/Scientific
 - repo: openmandriva_6_0
   subrepo: main/release
   srcname: llama-cpp
@@ -2583,6 +2544,20 @@
     - MIT AND Apache-2.0 AND LicenseRef-Fedora-Public-Domain
   categories:
     - Sciences/Other
+- repo: slitaz_x86_64
+  srcname: llama.cpp
+  binname: llama.cpp-dev
+  visiblename: llama.cpp-dev
+  version: b13368
+  origversion: null
+  status: outdated
+  summary: Development files for llama.cpp (development files)
+  maintainers:
+    - pankso@slitaz.org
+  licenses:
+    - MIT
+  categories:
+    - development
 - repo: openmandriva_cooker
   subrepo: main/release
   srcname: llama-cpp
@@ -2595,7 +2570,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: 1.1.1-1
-  status: newest
+  status: outdated
   summary: LLM inference in C/C++ (llama.cpp)
   maintainers:
     - bero@lindev.ch
@@ -2626,7 +2601,7 @@
     - libmtmd1
   visiblename: llamacpp
   version: 1.0.0
-  origversion: 1.0.0-2.1
+  origversion: 1.0.0-2.2
   status: outdated
   summary: Inference of Meta's LLaMA model (and others) in pure C/C++
   licenses:
@@ -2637,7 +2612,7 @@
   srcname: misc/llama.cpp
   binname: llama.cpp
   visiblename: misc/llama.cpp
-  version: 1.1.1
+  version: 1.2.0
   origversion: null
   status: newest
   summary: LLM inference in C/C++
@@ -2645,6 +2620,12 @@
     - pkgsrc-users@netbsd.org
   categories:
     - misc
+- repo: pld
+  srcname: llama.cpp
+  visiblename: llama.cpp
+  version: 1.0.0
+  origversion: 1.0.0-3
+  status: outdated
 - repo: raspbian_testing
   subrepo: main
   srcname: llama.cpp
@@ -2696,7 +2677,7 @@
   subrepo: versions
   binname: llama.cpp-sycl
   visiblename: llama.cpp-sycl
-  version: b13171
+  version: b13707
   origversion: null
   status: outdated
   licenses:
@@ -2705,7 +2686,7 @@
   subrepo: versions
   binname: llama.cpp-cu124
   visiblename: llama.cpp-cu124
-  version: b13171
+  version: b13707
   origversion: null
   status: outdated
   licenses:
@@ -2714,7 +2695,7 @@
   subrepo: versions
   binname: llama.cpp-cpu
   visiblename: llama.cpp-cpu
-  version: b13171
+  version: b13707
   origversion: null
   status: outdated
   licenses:
@@ -2723,7 +2704,7 @@
   subrepo: versions
   binname: llama.cpp-opencl
   visiblename: llama.cpp-opencl
-  version: b13171
+  version: b13707
   origversion: null
   status: outdated
   licenses:
@@ -2732,7 +2713,7 @@
   subrepo: versions
   binname: llama.cpp-vulkan
   visiblename: llama.cpp-vulkan
-  version: b13171
+  version: b13707
   origversion: null
   status: outdated
   licenses:
@@ -2756,37 +2737,9 @@
     - system
 - repo: slitaz_x86_64
   srcname: llama.cpp
-  binname: llama.cpp
-  visiblename: llama.cpp
-  version: b13171
-  origversion: null
-  status: outdated
-  summary: Lightweight LLM inference engine in C/C++ (runtime)
-  maintainers:
-    - pankso@slitaz.org
-  licenses:
-    - MIT
-  categories:
-    - misc
-- repo: slitaz_x86_64
-  srcname: llama.cpp
-  binname: llama.cpp-dev
-  visiblename: llama.cpp-dev
-  version: b13171
-  origversion: null
-  status: outdated
-  summary: Development files for llama.cpp (development files)
-  maintainers:
-    - pankso@slitaz.org
-  licenses:
-    - MIT
-  categories:
-    - development
-- repo: slitaz_x86_64
-  srcname: llama.cpp
   binname: llama.cpp-tools
   visiblename: llama.cpp-tools
-  version: b13171
+  version: b13368
   origversion: null
   status: outdated
   summary: Advanced tools for llama.cpp (quantization, benchmarking, training)
@@ -2812,7 +2765,7 @@
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   maintainers:
     - alecbcs@spack
     - rbberger@spack
@@ -2851,6 +2804,17 @@
     - anton@samokhvalov.xyz
   categories:
     - bin
+- repo: stalix_dev
+  srcname: bin/llama/cpp/vulkan
+  binname: bin/llama/cpp/vulkan
+  visiblename: bin/llama/cpp/vulkan
+  version: b7086
+  origversion: null
+  status: outdated
+  maintainers:
+    - anton@samokhvalov.xyz
+  categories:
+    - bin
 - repo: t2
   srcname: llama-cpp
   visiblename: llama-cpp
@@ -2868,7 +2832,7 @@
   srcname: llama-cpp
   binname: llama-cpp
   visiblename: llama-cpp
-  version: 1.1.1
+  version: 1.2.0
   origversion: null
   status: newest
   summary: LLM inference in C/C++
@@ -2970,8 +2934,8 @@
     - llama.cpp-tests
     - python3-gguf
   visiblename: llama.cpp
-  version: 1.1.1
-  origversion: 1:1.1.1+dfsg-1
+  version: 1.2.0
+  origversion: 1:1.2.0+dfsg-1
   status: newest
   maintainers:
     - debian-ai@lists.debian.org
@@ -2979,22 +2943,183 @@
     - mbaudier@argeo.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: llama.cpp-clblas-git
+  binname: llama.cpp-clblas-git
+  visiblename: llama.cpp-clblas-git
+  version: b5123.r1.bc091a4dc
+  origversion: b5123.r1.bc091a4dc-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with OpenCL optimizations)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-sycl-f16-git
+  binname: llama.cpp-sycl-f16-git
+  visiblename: llama.cpp-sycl-f16-git
+  version: b5123.r1.bc091a4dc
+  origversion: b5123.r1.bc091a4dc-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with Intel SYCL GPU optimizations and F16)
+  maintainers:
+    - skarbricat@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-sycl-f32-git
+  binname: llama.cpp-sycl-f32-git
+  visiblename: llama.cpp-sycl-f32-git
+  version: b5123.r1.bc091a4dc
+  origversion: b5123.r1.bc091a4dc-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with Intel SYCL GPU optimizations and F32)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-cublas-git
+  binname: llama.cpp-cublas-git
+  visiblename: llama.cpp-cublas-git
+  version: b6663.r1.c8dedc999
+  origversion: b6663.r1.c8dedc999-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with NVIDIA CUDA optimizations)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-cuda-bin
+  binname: llama.cpp-cuda-bin
+  visiblename: llama.cpp-cuda-bin
+  version: b13146
+  origversion: b13146-1
+  status: outdated
+  summary: llama.cpp upstream prebuilt binaries with the CUDA backend
+  maintainers:
+    - monsoon235@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-sycl-bin
+  binname: llama.cpp-sycl-bin
+  visiblename: llama.cpp-sycl-bin
+  version: b13146
+  origversion: b13146-1
+  status: outdated
+  summary: llama.cpp upstream prebuilt binaries with the SYCL backend (bundled oneAPI runtime)
+  maintainers:
+    - monsoon235@aur
+  licenses:
+    - Apache-2.0
+    - LicenseRef-intel
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-vulkan-bin
+  binname: llama.cpp-vulkan-bin
+  visiblename: llama.cpp-vulkan-bin
+  version: b13146
+  origversion: b13146-1
+  status: outdated
+  summary: llama.cpp upstream prebuilt binaries with the Vulkan backend
+  maintainers:
+    - monsoon235@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-cuda-git
+  binname: llama.cpp-cuda-git
+  visiblename: llama.cpp-cuda-git
+  version: b12879.r5.78c9ca4b06
+  origversion: b12879.r5.78c9ca4b06-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with NVIDIA CUDA optimizations)
+  maintainers:
+    - bink@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-git
+  binname: llama.cpp-git
+  visiblename: llama.cpp-git
+  version: b9554.r2.19bba67c1f
+  origversion: b9554.r2.19bba67c1f-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++
+  maintainers:
+    - lapsus@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-hip-git
+  binname: llama.cpp-hip-git
+  visiblename: llama.cpp-hip-git
+  version: b9881.r1.g4871961
+  origversion: b9881.r1.g4871961-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with AMD ROCm optimizations, git version)
+  maintainers:
+    - orion-zhen@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-sycl
+  binname: llama.cpp-sycl
+  visiblename: llama.cpp-sycl
+  version: v1.2.0
+  origversion: v1.2.0-1
+  status: outdated
+  summary: llama.cpp with Intel Arc GPU acceleration via SYCL/oneAPI. Please read the README on Codeberg before use.
+  maintainers:
+    - cantosun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-sycl-f16
+  binname: llama.cpp-sycl-f16
+  visiblename: llama.cpp-sycl-f16
+  version: b6039
+  origversion: b6039-1
+  status: outdated
+  summary: Port of Facebook's LLaMA model in C/C++ (with Intel SYCL GPU optimizations and F16)
+  maintainers:
+    - heyrict@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-sycl-f32
+  binname: llama.cpp-sycl-f32
+  visiblename: llama.cpp-sycl-f32
+  version: b6039
+  origversion: b6039-1
+  status: outdated
+  summary: Port of Facebook's LLaMA model in C/C++ (with Intel SYCL GPU optimizations and F32)
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: llama.cpp-vulkan-git
+  binname: llama.cpp-vulkan-git
+  visiblename: llama.cpp-vulkan-git
+  version: b11462.r9.42b021b4dc
+  origversion: b11462.r9.42b021b4dc-1
+  status: rolling
+  summary: Port of Facebook's LLaMA model in C/C++ (with Vulkan optimizations)
+  maintainers:
+    - rubin55@aur
+  licenses:
+    - MIT
 - repo: vcpkg
   srcname: llama-cpp
   visiblename: llama-cpp
   version: 1.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: LLM inference in C/C++
-- repo: wikidata
-  srcname: Q125998452
-  visiblename: llama.cpp
-  version: 1.1.1
-  origversion: null
-  status: newest
-  summary: large language model inferencing library written in C++
-  licenses:
-    - MIT License
 - repo: xrepo
   srcname: llama.cpp
   visiblename: llama.cpp
@@ -3011,7 +3136,7 @@
     - libllama1
     - libllama-devel
   visiblename: llama.cpp
-  version: 1.1.1
+  version: 1.2.0
   origversion: null
   status: newest
   summary: LLM inference in C/C++
